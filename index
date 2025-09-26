@@ -169,7 +169,7 @@
 
     <script>
         // Remplacez par l'URL de votre webhook n8n
-        const WEBHOOK_URL = 'http://localhost:5678/webhook-test/comptes';
+        const WEBHOOK_URL = 'https://primary-production-dcb2.up.railway.app/webhook-test/finance-tracker';
         
         function fillExample(text) {
             document.getElementById('message').value = text;
